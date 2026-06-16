@@ -16,7 +16,7 @@ public class Task1 {
 
 	    for (LoanAccount account : accounts) {
 
-	        // FIX: dueDate may be null for restructured accounts
+	        // dueDate may be null for restructured accounts
 	        if (account.getDueDate() != null &&
 	            account.getDueDate().before(today)) {
 
